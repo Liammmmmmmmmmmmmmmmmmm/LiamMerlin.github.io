@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Liam Merlin-Le Vourch – Portfolio</title>
+  <meta name="description" content="Portfolio de Liam Merlin-Le Vourch, étudiant en BUT Informatique à l'IUT de Nantes : projets en Python, Go, Kotlin, web.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">Liam<span>.</span></a>
+    <nav>
+      <a href="#a-propos">À propos</a>
+      <a href="#projets">Projets</a>
+      <a href="#competences">Compétences</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="a-propos">
+      <div class="hero-text">
+        <p class="eyebrow">Hey there !</p>
+        <h1>Je suis Liam</h1>
+        <p class="lead">
+          Étudiant en BUT Informatique à l'IUT de Nantes, je me passionne pour le développement
+          en Python et en Go, et je maîtrise désormais le Kotlin. Très déterminé à apprendre de
+          nouvelles choses, ma capacité de remise en question et mon sens de l'écoute me
+          permettent de m'améliorer constamment.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="#projets">Voir mes projets</a>
+          <a class="btn" href="https://www.canva.com/design/DAG4ARuvTkE/unDShmvoNag0l17sHsOaBw/view" target="_blank" rel="noopener">Voir mon CV</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <img src="https://cdn.prod.website-files.com/697c58a140d57bf21b380056/697c63e24ad3b033fdd11064_IMG_20260130_085135.jpg" alt="Portrait de Liam">
+      </figure>
+    </section>
+
+    <section id="projets">
+      <h2>Projets</h2>
+      <div class="filters" role="group" aria-label="Filtrer les projets">
+        <button class="chip active" data-filter="all">Tous</button>
+        <button class="chip" data-filter="academique">Académiques</button>
+        <button class="chip" data-filter="personnel">Personnels</button>
+        <button class="chip" data-filter="professionnel">Professionnels</button>
+      </div>
+      <div id="project-grid" class="grid"></div>
+      <p id="empty-msg" class="empty" hidden></p>
+    </section>
+
+    <section id="competences">
+      <h2>Compétences</h2>
+      <div id="skills" class="skills"></div>
+    </section>
+
+    <section id="contact">
+      <h2>Me contacter</h2>
+      <p>Je suis à la recherche d'opportunités (stage, alternance) pour mettre en pratique mes compétences.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:liammerlin44@gmail.com">liammerlin44@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/liam-merlin-b550103a6/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/" id="github-link" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">© <span id="year"></span> Liam Merlin-Le Vourch</footer>
+
+  <div id="lightbox" class="lightbox" hidden>
+    <button class="lightbox-close" aria-label="Fermer">×</button>
+    <img alt="">
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
