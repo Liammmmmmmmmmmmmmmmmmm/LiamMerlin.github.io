@@ -49,4 +49,4 @@ python3 -m http.server 8000
 3. Le site sera en ligne sur `https://<pseudo>.github.io/portfolio/`.
 
 > Les images actuelles pointent encore vers le CDN Webflow. Pense à les télécharger
-> dans `assets/` et à mettre à jour les chemins, au cas où le site Webflow serait supprimé.
+> dans `assets/` et à mettre à jour les chemins, au cas où le site Webflow serait supprimé.   
