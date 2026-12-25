@@ -22,7 +22,7 @@ const PROJECTS = [
       "https://raw.githubusercontent.com/Liammmmmmmmmmmmmmmmmmm/The-Knights-Gauntlet/main/assets/The%20Knight%E2%80%99s%20Gauntlet.png"
     ],
     links: [
-      { label: "Code source", url: "https://github.com/Liammmmmmmmmmmmmmm/The-Knights-Gauntlet" }
+      { label: "Code source", url: "https://github.com/Liammmmmmmmmmmmmmmmmmm/The-Knights-Gauntlet" }
     ]
   },
   {
